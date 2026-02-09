@@ -1,10 +1,86 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First GitHub Page</title>
+<meta charset="UTF-8">
+<title>Uday Dhakar | GitHub Pages</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(120deg, #1e3c72, #2a5298);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(10px);
+        padding: 40px 50px;
+        border-radius: 18px;
+        text-align: center;
+        width: 380px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        animation: fadeIn 1.2s ease-in-out;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 18px;
+        font-weight: normal;
+        margin-bottom: 25px;
+        color: #e0e0e0;
+    }
+
+    .info {
+        background: rgba(255, 255, 255, 0.18);
+        padding: 12px;
+        border-radius: 10px;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    footer {
+        margin-top: 25px;
+        font-size: 13px;
+        color: #ddd;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
 </head>
+
 <body>
-    <h1>Welcome to My Website</h1>
-    <p>My first website hosted on GitHub Pages.</p>
+
+<div class="card">
+    <h1>Uday Dhakar</h1>
+    <h2>B.Tech Student</h2>
+
+    <div class="info">Roll No: <strong>UI23EC64</strong></div>
+    <div class="info">Course: Web Engineering</div>
+    <div class="info">Experiment 4 – GitHub Pages</div>
+
+    <footer>
+        © 2026 | Hosted using GitHub Pages
+    </footer>
+</div>
+
 </body>
 </html>
